@@ -1,0 +1,18 @@
+{
+  "name": "magpie-omniai",
+  "version": "0.1.0",
+  "private": true,
+  "description": "OmniAI daily check-in and account balance plugin for Magpie",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": "./index.mjs",
+  "files": ["index.mjs", "src/", "README.md", "LICENSE"],
+  "engines": { "node": ">=22.8" },
+  "scripts": {
+    "check": "node --check index.mjs && node --check src/client.mjs && node --check src/browser-login.mjs",
+    "test": "node --test --test-isolation=none test/*.test.mjs",
+    "test:host": "node scripts/host-smoke.mjs"
+  },
+  "repository": { "type": "git", "url": "git+https://github.com/wuyands/magpie-omniai.git" },
+  "license": "MIT"
+}

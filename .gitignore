@@ -1,0 +1,10 @@
+node_modules/
+coverage/
+.env
+.env.*
+*.log
+*.tgz
+.auth/
+plugin-auth.json
+.smoke/
+test/results.json
