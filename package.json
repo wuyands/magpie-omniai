@@ -10,7 +10,7 @@
   "engines": { "node": ">=22.8" },
   "scripts": {
     "check": "node --check index.mjs && node --check src/client.mjs && node --check src/browser-login.mjs",
-    "test": "node --test --test-isolation=none test/*.test.mjs",
+    "test": "node --test test/plugin.test.mjs test/refresh.test.mjs test/browser-login.test.mjs",
     "test:host": "node scripts/host-smoke.mjs"
   },
   "repository": { "type": "git", "url": "git+https://github.com/wuyands/magpie-omniai.git" },
